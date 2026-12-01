@@ -51,16 +51,19 @@ main{max-width:860px;margin:0 auto;padding:60px 40px 80px}
 .t-date{font-size:.77rem;color:#1a8b78;line-height:1.6;padding-top:2px}
 .t-info h3{font-size:.94rem;font-weight:500;color:#0d1f35;margin-bottom:3px}
 .t-info p{font-size:.81rem;color:#6b7b8d;line-height:1.6}
+.t-info .t-desc{margin-top:6px;font-size:.78rem;color:#1c1c2e;word-break:keep-all}
 .badge{display:inline-block;background:#e6f5f3;color:#1a8b78;font-size:.7rem;font-weight:500;padding:2px 9px;border-radius:4px;margin-top:6px}
 /* ── skills ── */
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.skill-card h3,.skill-card p{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:900px){.skills-grid{grid-template-columns:repeat(2,1fr)}}
 .skill-card{background:#fff;border:1px solid #dce8e5;border-radius:10px;padding:18px;transition:border-color .2s,transform .2s,box-shadow .2s}
 .skill-card:hover{border-color:#1a8b78;transform:translateY(-2px);box-shadow:0 5px 18px rgba(26,139,120,.09)}
 .skill-card h3{font-size:.98rem;font-weight:700;color:#0d1f35;letter-spacing:.04em;margin-bottom:5px}
 .skill-card p{font-size:.72rem;color:#6b7b8d;line-height:1.5}
 .skill-bar{margin-top:11px;height:3px;background:#dce8e5;border-radius:2px;overflow:hidden}
 .skill-fill{height:100%;background:linear-gradient(90deg,#1a8b78,#25bfa8);border-radius:2px;animation:bar-in .9s ease both}
-.skill-level{margin-top:6px;font-size:.7rem;color:#1a8b78;font-weight:500}
+.skill-level{margin-top:10px;padding-top:9px;border-top:1px solid #e6f0ee;line-height:1.55;font-size:.7rem;color:#1a8b78;font-weight:500}
 @keyframes bar-in{from{width:0!important}}
 /* ── papers ── */
 .paper{padding:16px 20px;background:#fff;border-left:3px solid #1a8b78;border-radius:0 8px 8px 0;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.04);transition:border-left-width .2s,padding-left .2s,box-shadow .2s}
@@ -71,14 +74,15 @@ main{max-width:860px;margin:0 auto;padding:60px 40px 80px}
 .paper-date{font-size:.72rem;color:#1a8b78;font-weight:500}
 /* ── projects ── */
 .projects{display:flex;flex-direction:column;gap:11px}
-.project{background:#fff;border:1px solid #dce8e5;border-radius:10px;padding:16px 20px;display:grid;grid-template-columns:auto 1fr auto;column-gap:13px;row-gap:5px;align-items:start;transition:box-shadow .2s}
+.project{background:#fff;border:1px solid #dce8e5;border-radius:10px;padding:16px 20px;display:grid;grid-template-columns:88px 1fr 80px;column-gap:13px;row-gap:5px;align-items:start;transition:box-shadow .2s}
 .project:hover{box-shadow:0 4px 18px rgba(26,139,120,.09)}
-.proj-org{background:#e6f5f3;color:#1a8b78;font-size:.7rem;font-weight:500;padding:3px 9px;border-radius:5px;white-space:nowrap;margin-top:1px}
+.proj-org{display:block;width:88px;box-sizing:border-box;text-align:center;background:#e6f5f3;color:#1a8b78;font-size:.7rem;font-weight:500;line-height:1.5;padding:3px 0;border:1px solid #e6f5f3;border-radius:4px;white-space:nowrap;margin-top:2px}
 .proj-body{min-width:0}
 .proj-title{font-size:.85rem;color:#1c1c2e;line-height:1.65;overflow-wrap:break-word;word-break:keep-all}
 .proj-period{font-size:.71rem;color:#6b7b8d;margin-top:3px}
-.proj-actions{display:flex;flex-direction:column;gap:5px;align-items:flex-end}
-.proj-role{background:#1a8b78;color:#fff;font-size:.68rem;font-weight:500;padding:2px 9px;border-radius:4px;white-space:nowrap}
+.proj-actions{display:flex;flex-direction:column;gap:6px;align-items:stretch;margin-top:2px}
+.proj-actions .btn-link{width:80px;box-sizing:border-box;justify-content:center;font-size:.7rem;line-height:1.5;padding:3px 0}
+.proj-role{display:block;width:80px;box-sizing:border-box;text-align:center;background:#1a8b78;color:#fff;font-size:.7rem;font-weight:500;line-height:1.5;padding:3px 0;border:1px solid #1a8b78;border-radius:4px;white-space:nowrap}
 /* ── shared button-link ── */
 .btn-link{display:inline-flex;align-items:center;gap:4px;font-size:.7rem;color:#1a8b78;font-weight:500;text-decoration:none;padding:2px 8px;border:1px solid #1a8b78;border-radius:4px;white-space:nowrap;transition:background .2s,color .2s}
 .btn-link:hover{background:#1a8b78;color:#fff}
@@ -135,7 +139,7 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
   .t-date{padding-top:0}
   .skills-grid{grid-template-columns:1fr}
   .project{grid-template-columns:1fr;row-gap:7px}
-  .proj-actions{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .proj-actions{flex-direction:row;align-items:center;flex-wrap:wrap;margin-top:0}
   .conf-grid{grid-template-columns:1fr}
   .conf-card img{aspect-ratio:4/3}
   .poster-grid{grid-template-columns:repeat(2,1fr)}
@@ -203,7 +207,7 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
   <div>
     <div class="timeline-row" style="border-bottom:none;padding-top:2px">
       <div class="t-date">2026.03.10 &#8212;<br>현재</div>
-      <div class="t-info"><h3>국립수산과학원</h3><p>식품안전가공과 &#183; 석사 후 연구원</p></div>
+      <div class="t-info"><h3>국립수산과학원</h3><p>식품안전가공과 &#183; 석사 후 연구원</p><p class="t-desc">LC&#8209;MS/MS, GC&#8209;MS/MS를 활용한 잔류농약&#183;항생제&#183;위해요소 분석 및 수산식품 전처리</p></div>
     </div>
   </div>
 </section>
@@ -214,18 +218,19 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
   <div class="skills-grid">
     <div class="skill-card">
       <h3>HPLC</h3><p>High Performance Liquid Chromatography</p>
-      <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-      <p class="skill-level">기능 대부분 활용 가능</p>
+      <p class="skill-level">기기 세팅, 정성&#183;정량 분석 및 데이터 해석 등 전반적인 기능 활용 가능</p>
     </div>
     <div class="skill-card">
       <h3>LC&#8209;MS</h3><p>Liquid Chromatography&#8211;Mass Spectrometry</p>
-      <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-      <p class="skill-level">기능 대부분 활용 가능</p>
+      <p class="skill-level">기기 세팅, 정성&#183;정량 분석 및 데이터 해석 등 전반적인 기능 활용 가능</p>
     </div>
     <div class="skill-card">
       <h3>GC&#8209;MS</h3><p>Gas Chromatography&#8211;Mass Spectrometry</p>
-      <div class="skill-bar"><div class="skill-fill" style="width:55%"></div></div>
-      <p class="skill-level">일부 기능 활용 가능</p>
+      <p class="skill-level">기초 분석 및 일부 기능 활용 가능</p>
+    </div>
+    <div class="skill-card">
+      <h3>전임상 동물실험 (Mouse)</h3><p>Preclinical Animal Study</p>
+      <p class="skill-level">사육 관리, 투여(경구), 채혈, 해부 및 질환 모델 유효성 평가 수행 가능</p>
     </div>
   </div>
 </section>
@@ -234,6 +239,13 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
 <section class="section">
   <div class="section-head"><h2>논문</h2><div class="section-line"></div></div>
   <div class="paper">
+    <h3>The Influence of Solvent Choice on the Extraction of Bioactive Compounds from Asteraceae: A Comparative Review</h3>
+    <div class="paper-meta">
+      <span class="paper-date">2024.10</span>
+      <a class="btn-link" href="https://doi.org/10.3390/foods13193151" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="11" height="11" fill="currentColor"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zm-9 2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7H5V7h7V5H5z"/></svg>링크</a>
+    </div>
+  </div>
+  <div class="paper">
     <h3>Lipidomic Profiling&#8211;Based Identification of Novel Quality Markers Reflecting Freshness Changes in Triploid Oysters</h3>
     <div class="paper-meta">
       <span class="paper-date">2026.02</span>
@@ -241,10 +253,9 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
     </div>
   </div>
   <div class="paper">
-    <h3>The Influence of Solvent Choice on the Extraction of Bioactive Compounds from Asteraceae: A Comparative Review</h3>
+    <h3>Lipidomic marker of freshness decline in refrigerated triploid Pacific oyster (Crassostrea gigas): oxidative and hydrolytic routes separated</h3>
     <div class="paper-meta">
-      <span class="paper-date">2024.10</span>
-      <a class="btn-link" href="https://doi.org/10.3390/foods13193151" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="11" height="11" fill="currentColor"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zm-9 2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7H5V7h7V5H5z"/></svg>링크</a>
+      <span class="paper-date">Under Review</span>
     </div>
   </div>
 </section>
@@ -307,7 +318,7 @@ footer{background:#0d1f35;color:rgba(255,255,255,.38);text-align:center;padding:
     </div>
     <div class="conf-card" data-zoom>
       <img id="img-ksfs" src="" alt="한국식품과학회">
-      <div class="conf-cap"><span class="conf-badge">한국식품과학회</span><p>한국식품과학회 학술대회<br>포스터 발표 &#8211; P02-004</p></div>
+      <div class="conf-cap"><span class="conf-badge">한국식품과학회</span><p>한국식품과학회 학술대회<br>국내 &#183; 포스터 발표</p></div>
     </div>
   </div>
   <div class="poster-grid">
